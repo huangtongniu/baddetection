@@ -1,0 +1,100 @@
+﻿# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook & Checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDE & Editor Configurations
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+.devcontainer/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# OS-generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+*.stackdump
+
+# Large Datasets & Raw Images (Keep repo lightweight)
+30粒坏品图片/
+30*坏品图片/
+NEU-DET/
+datasets/
+**/datasets/**
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.webp
+*.raw
+*.mp4
+*.avi
+*.mov
+
+# Neural Network Weights & Checkpoints (Keep large binaries out of Git)
+*.pt
+*.pth
+*.weights
+*.onnx
+*.engine
+*.bin
+*.ts
+*.pb
+*.tflite
+*.mlmodel
+*.mlpackage
+*.torchscript
+*.h5
+*.mnn
+*.rknn
+weights/
+**/weights/**
+
+# Training Logs, Artifacts & Experiment Runs
+runs/
+**/runs/**
+wandb/
+mlruns/
+*.log
+*.sqlite3
+*.sqlite3-journal
